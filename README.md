@@ -60,7 +60,7 @@ grid on;
 xlabel('Time (Seconds)');
 ```
 ### 3. FM Modulation
-![FM Modulation](FM_Output.png)
+![FM Modulation Output](FM_Output.png)
 ```matalab
 clc;
 clear;
