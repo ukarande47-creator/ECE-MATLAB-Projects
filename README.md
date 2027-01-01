@@ -3,7 +3,7 @@ My MATLAB ECE Projects
 ## MATLAB Project Outputs
 
 ### 1. Sine Wave Generation
-![Sine Wave](Sine_Wave_Output.png)
+![Sine Wave](Sine_Wave_output(1).png)
 ```matalab
 clc;
 clear;
