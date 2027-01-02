@@ -60,7 +60,7 @@ grid on;
 xlabel('Time (Seconds)');
 ```
 ### 3. FM Modulation
-![FM Modulation Output](FM_Output.png)
+![FM Modulation Output](Fm_Output.png)
 ```matalab
 clc;
 clear;
@@ -99,9 +99,9 @@ xlabel('Time (Seconds)');
 ```
 ### 4. FFT Analysis
 ![FFT Analysis](FFT_Output.png)
+```matlab
 clc;
 clear;
-```matalab
 close all;
 
 Fs = 1000;
@@ -131,8 +131,9 @@ grid on;
 ```
 ### 5. Digital Filter Design
 ![Digital Filter](Digital_Filter_Output.png)
+
+```matlab
 clc;
-```matalab
 clear;
 close all;
 
