@@ -3,7 +3,7 @@ My MATLAB ECE Projects
 ## MATLAB Project Outputs
 
 ### 1. Sine Wave 
-![Sine Wave Output](Sine_Wave_Output(1).png)
+![Sine Wave Output](./Sine_Wave_output%20%281%29.png)
 ```matalab
 clc;
 clear;
@@ -130,8 +130,7 @@ ylabel('Amplitude');
 grid on;
 ```
 ### 5. Digital Filter Design
-![Digital Filter](Digital_Filter_Output.png)
-
+![Digital Filter Output](./Digital_Filter_output.png)
 ```matlab
 clc;
 clear;
